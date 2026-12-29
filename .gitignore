@@ -1,0 +1,12 @@
+/upstream/
+/*.apk
+/*.log
+/*.ps1
+/*.png
+*.iml
+.idea/
+.gradle/
+.kotlin/
+build/
+local.properties
+.cxx/

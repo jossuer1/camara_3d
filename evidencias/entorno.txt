@@ -1,0 +1,28 @@
+{
+  "name": "Android Studio",
+  "version": "AI-262.9437.185.2621.16467767",
+  "versionSuffix": "",
+openjdk version "25.0.3" 2026-04-21
+OpenJDK Runtime Environment (build 25.0.3+-15898627-b508.16)
+OpenJDK 64-Bit Server VM (build 25.0.3+-15898627-b508.16, mixed mode)
+android-33
+android-34
+android-35
+android-36
+android-37.0
+35.0.0
+36.0.0
+Android Debug Bridge version 1.0.41
+Version 37.0.1-15733141
+Installed as C:\Users\ASUS\AppData\Local\Android\Sdk\platform-tools\adb.exe
+Running on Windows 10.0.26300
+List of devices attached
+emulator-5554          device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 device:emu64xa transport_id:1
+
+37
+
+    versionName=1.58.263130293
+abi.type=x86_64
+hw.camera.back=virtualscene
+image.sysdir.1=system-images\android-37.0\google_apis_playstore\x86_64\
+

@@ -1,0 +1,12 @@
+12-29 03:52:07.988  5476  5476 E native  : Failed to create java data source utils.
+12-29 03:52:07.988  5476  5476 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:52:07.988  5476  5476 E native  : Failed to create java data source utils.
+12-29 03:52:08.027  5476  5476 E native  : E0000 00:00:1798516328.027326    5476 error_policy_util.cc:263] 
+12-29 03:52:08.027  5476  5476 E native  : ################ ARCore Native Error ##################
+12-29 03:52:08.027  5476  5476 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:52:08.027  5476  5476 E native  : Failed to create java data source utils.
+12-29 03:52:08.044  5476  5476 E HelloArActivity: ARCore threw an exception
+12-29 03:52:08.044  5476  5476 E HelloArActivity: com.google.ar.core.exceptions.FatalException
+12-29 03:52:08.044  5476  5476 E HelloArActivity: 	at com.google.ar.core.Session.throwExceptionFromArStatus(Session.java:15)
+12-29 03:52:08.663  5476  5557 E AndroidRuntime: FATAL EXCEPTION: GLThread 68
+12-29 03:52:08.663  5476  5557 E AndroidRuntime: android.opengl.GLException: Shader link failed: Fragment shader active uniforms exceed GL_MAX_FRAGMENT_UNIFORM_VECTORS (261)

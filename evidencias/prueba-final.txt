@@ -1,0 +1,12 @@
+12-29 03:54:29.250  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:54:29.250  6558  6558 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:54:29.250  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:54:29.292  6558  6558 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:54:29.292  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:54:29.302  6558  6558 E HelloArActivity: com.google.ar.core.exceptions.FatalException
+12-29 03:55:53.632  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:55:53.632  6558  6558 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:55:53.632  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:55:53.714  6558  6558 E native  : Failed to create cameras using image subsystem from java stack.
+12-29 03:55:53.714  6558  6558 E native  : Failed to create java data source utils.
+12-29 03:55:53.715  6558  6558 E HelloArActivity: com.google.ar.core.exceptions.FatalException
