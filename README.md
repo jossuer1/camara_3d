@@ -45,6 +45,18 @@ Se adaptó el [ejemplo oficial de Google](https://github.com/google-ar/arcore-an
 
 **Cómo reproducir la experiencia en un equipo compatible.** Verificar el [modelo de teléfono](https://developers.google.com/ar/devices) y actualizar Google Play Services for AR o seguir la [guía oficial del emulador](https://developers.google.com/ar/develop/java/emulator). Abrir EPN AR, permitir la cámara y moverla lentamente sobre una mesa iluminada con textura. ARCore combina puntos visuales y movimiento para estimar la posición del dispositivo y detectar planos. Al tocar la superficie, la aplicación proyecta un rayo desde la pantalla, selecciona una intersección válida y crea un ancla. El ejemplo dibuja el modelo pawn.obj respecto a esa ancla. Al desplazarse alrededor de la mesa, el objeto debería conservar su posición respecto a la superficie.
 
+### Prueba en mi Infinix HOT 30
+
+Instalé y abrí EPN AR en mi **Infinix HOT 30 con Android 13**. La aplicación solicitó instalar o actualizar Servicios de Google Play para RA. Al abrir la ficha en Google Play, vi que el servicio solo estaba disponible para otros dispositivos vinculados a mi cuenta.
+
+El HOT 30 no figura en la [lista oficial de dispositivos compatibles con ARCore](https://developers.google.com/ar/devices). Sin el servicio requerido, no pude iniciar la sesión de realidad aumentada ni probar la detección de planos y el anclaje 3D en mi teléfono.
+
+Los otros teléfonos vinculados a mi cuenta pertenecen a la empresa donde trabajo. No tengo autorización para usarlos en actividades académicas.
+
+| Solicitud de actualización | Inicio de sesión fallido | Disponibilidad en Google Play |
+|---|---|---|
+| [![EPN AR solicita actualizar el servicio](evidencias/infinix-solicitud.png)](evidencias/infinix-solicitud.png) | [![EPN AR indica que falta el servicio](evidencias/infinix-sesion.png)](evidencias/infinix-sesion.png) | [![Google Play ofrece el servicio solo para otros dispositivos](evidencias/infinix-play.png)](evidencias/infinix-play.png) |
+
 ## Preguntas de reflexión
 
 1. **¿Qué diferencia hay entre Android nativo, Flutter e Ionic?** En Android nativo usé Kotlin y Compose y accedí directamente al SDK. Flutter usa Dart y su propio sistema de widgets. Ionic emplea tecnologías web y puede acceder a funciones nativas mediante Capacitor. Estos dos últimos permiten compartir más código entre plataformas.
